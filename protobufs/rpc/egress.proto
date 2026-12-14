@@ -83,7 +83,8 @@ message StartEgressRequest {
   double estimated_cpu = 14;
   int32 retry_count = 15;
 
-  // Propagated from the caller's StartEgressRequest for retry deduplication.
+  // Required. Carries the caller's non-empty idempotency key from StartEgressRequest into
+  // the internal request.
   string idempotency_key = 19;
 }
 
