@@ -82,6 +82,9 @@ message StartEgressRequest {
   bool cloud_backup_enabled = 10;
   double estimated_cpu = 14;
   int32 retry_count = 15;
+
+  // Propagated from the caller's StartEgressRequest for retry deduplication.
+  string idempotency_key = 19;
 }
 
 message ListActiveEgressRequest {}
